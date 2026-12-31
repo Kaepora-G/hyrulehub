@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zelda Wordle — The Legend of Zelda Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top-bar">
+  <button class="menu-toggle" aria-label="Open navigation">&#9776;</button>
+  <h1 class="site-title"><span class="gold">ZELDA</span> HUB</h1>
+</header>
+
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <div class="triforce-icon"></div>
+    <div class="brand-text">
+      <div class="brand-name">ZELDA HUB</div>
+      <div class="brand-tag">Hyrule Archive</div>
+    </div>
+  </div>
+
+  <ul class="nav-menu">
+    <li><a href="index.html" class="nav-link" data-section="home"><span class="icon">&#9733;</span>Home</a></li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown">
+        <summary class="nav-summary">Game Lore <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="lore.html" class="nav-link">All Titles</a></li>
+          <li><a href="games/ocarina-of-time.html" class="nav-link">Ocarina of Time</a></li>
+          <li><a href="games/breath-of-the-wild.html" class="nav-link">Breath of the Wild</a></li>
+          <li><a href="games/tears-of-the-kingdom.html" class="nav-link">Tears of the Kingdom</a></li>
+          <li><a href="games/majoras-mask.html" class="nav-link">Majora's Mask</a></li>
+          <li><a href="games/wind-waker.html" class="nav-link">The Wind Waker</a></li>
+          <li><a href="games/twilight-princess.html" class="nav-link">Twilight Princess</a></li>
+          <li><a href="games/link-to-the-past.html" class="nav-link">A Link to the Past</a></li>
+          <li><a href="games/skyward-sword.html" class="nav-link">Skyward Sword</a></li>
+          <li><a href="games/link-between-worlds.html" class="nav-link">A Link Between Worlds</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown" open>
+        <summary class="nav-summary">Mini-Games <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="wordle.html" class="nav-link active">Zelda Wordle</a></li>
+          <li><a href="trivia.html" class="nav-link">Zelda Trivia Rush</a></li>
+          <li><a href="minigames.html" class="nav-link">Mini-Games Hub</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li><a href="guides.html" class="nav-link"><span class="icon">&#10004;</span>100% Completion Guides</a></li>
+    <li><a href="videos.html" class="nav-link"><span class="icon">&#9755;</span>Video Tutorials</a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    The Legend of Zelda Hub<br>
+    <span style="font-size:0.6rem; opacity:0.8;">A fan-made Hyrule archive &mdash; not affiliated with Nintendo.</span>
+  </div>
+</nav>
+
+<main class="content">
+  <div class="section" style="max-width:520px;">
+    <h2 class="wordle-title">Zelda Wordle</h2>
+    <div id="wordle-msg" class="wordle-msg"></div>
+
+    <div class="wordle-board" id="wordle-board"></div>
+
+    <div class="wordle-status" id="wordle-status">Guess the Zelda word &mdash; 4 to 8 letters, 6 tries.</div>
+
+    <div class="wordle-kb" id="wordle-kb">
+      <div class="row"><button data-key="Q">Q</button><button data-key="W">W</button><button data-key="E">E</button><button data-key="R">R</button><button data-key="T">T</button><button data-key="Y">Y</button><button data-key="U">U</button><button data-key="I">I</button><button data-key="O">O</button><button data-key="P">P</button></div>
+      <div class="row"><button data-key="A">A</button><button data-key="S">S</button><button data-key="D">D</button><button data-key="F">F</button><button data-key="G">G</button><button data-key="H">H</button><button data-key="J">J</button><button data-key="K">K</button><button data-key="L">L</button></div>
+      <div class="row"><button class="wide" data-key="ENTER">ENTER</button><button data-key="Z">Z</button><button data-key="X">X</button><button data-key="C">C</button><button data-key="V">V</button><button data-key="B">B</button><button data-key="N">N</button><button data-key="M">M</button><button data-key="BACK">&#9003;</button></div>
+    </div>
+
+    <div class="wordle-stats">
+      <div class="wordle-stat"><div class="val" id="wl-wins">0</div><div class="lbl">Wins</div></div>
+      <div class="wordle-stat"><div class="val" id="wl-losses">0</div><div class="lbl">Losses</div></div>
+      <div class="wordle-stat"><div class="val" id="wl-streak">0</div><div class="lbl">Streak</div></div>
+      <div class="wordle-stat"><div class="val" id="wl-max">0</div><div class="lbl">Best Streak</div></div>
+      <div class="wordle-stat"><div class="val" id="wl-played">0</div><div class="lbl">Played</div></div>
+    </div>
+
+    <button class="btn secondary" id="wordle-new-game">New Game</button>
+    <p style="font-size:0.8rem; color:var(--muted); text-align:center; margin-top:0.75rem;">Words are Zelda characters, items, and locations &mdash; e.g. ZELDA, GANON, EPONA, KOROK, SHEIK, SWORD. Progress saves in your browser.</p>
+  </div>
+</main>
+
+<div class="overlay" id="overlay"></div>
+<script src="js/main.js"></script>
+<script src="js/wordle.js"></script>
+</body>
+</html>

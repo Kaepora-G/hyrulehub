@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Lore — The Legend of Zelda Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top-bar">
+  <button class="menu-toggle" aria-label="Open navigation">&#9776;</button>
+  <h1 class="site-title"><span class="gold">ZELDA</span> HUB</h1>
+</header>
+
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <div class="triforce-icon"></div>
+    <div class="brand-text">
+      <div class="brand-name">ZELDA HUB</div>
+      <div class="brand-tag">Hyrule Archive</div>
+    </div>
+  </div>
+
+  <ul class="nav-menu">
+    <li><a href="index.html" class="nav-link" data-section="home"><span class="icon">&#9733;</span>Home</a></li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown" open>
+        <summary class="nav-summary">Game Lore <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="lore.html" class="nav-link active">All Titles</a></li>
+          <li><a href="games/ocarina-of-time.html" class="nav-link">Ocarina of Time</a></li>
+          <li><a href="games/breath-of-the-wild.html" class="nav-link">Breath of the Wild</a></li>
+          <li><a href="games/tears-of-the-kingdom.html" class="nav-link">Tears of the Kingdom</a></li>
+          <li><a href="games/majoras-mask.html" class="nav-link">Majora's Mask</a></li>
+          <li><a href="games/wind-waker.html" class="nav-link">The Wind Waker</a></li>
+          <li><a href="games/twilight-princess.html" class="nav-link">Twilight Princess</a></li>
+          <li><a href="games/link-to-the-past.html" class="nav-link">A Link to the Past</a></li>
+          <li><a href="games/skyward-sword.html" class="nav-link">Skyward Sword</a></li>
+          <li><a href="games/link-between-worlds.html" class="nav-link">A Link Between Worlds</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown">
+        <summary class="nav-summary">Mini-Games <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="wordle.html" class="nav-link">Zelda Wordle</a></li>
+          <li><a href="trivia.html" class="nav-link">Zelda Trivia Rush</a></li>
+          <li><a href="minigames.html" class="nav-link">Mini-Games Hub</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li><a href="guides.html" class="nav-link"><span class="icon">&#10004;</span>100% Completion Guides</a></li>
+    <li><a href="videos.html" class="nav-link"><span class="icon">&#9755;</span>Video Tutorials</a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    The Legend of Zelda Hub<br>
+    <span style="font-size:0.6rem; opacity:0.8;">A fan-made Hyrule archive &mdash; not affiliated with Nintendo.</span>
+  </div>
+</nav>
+
+<main class="content">
+  <div class="section">
+    <header class="page-header">
+      <h1><span class="h1-icon">&#128197;</span>Game Lore</h1>
+      <p class="lead">Select a title from the dropdown or grid below to read its story summary, timeline placement, and key characters. Click any card for the full game page.</p>
+    </header>
+
+    <div class="card" style="max-width:460px;">
+      <label for="lore-picker" style="display:block; font-weight:800; font-size:0.85rem; text-transform:uppercase; letter-spacing:1px; color:var(--zelda-green-dark); margin-bottom:0.4rem;">Choose a title</label>
+      <select id="lore-picker" style="width:100%; padding:0.55rem; border:1px solid var(--border); border-radius:var(--radius); background:#fff; font-family:var(--sans); font-size:0.95rem;">
+        <option value="">-- Select a game --</option>
+        <option value="games/ocarina-of-time.html">The Legend of Zelda: Ocarina of Time</option>
+        <option value="games/breath-of-the-wild.html">The Legend of Zelda: Breath of the Wild</option>
+        <option value="games/tears-of-the-kingdom.html">The Legend of Zelda: Tears of the Kingdom</option>
+        <option value="games/majoras-mask.html">The Legend of Zelda: Majora's Mask</option>
+        <option value="games/wind-waker.html">The Legend of Zelda: The Wind Waker</option>
+        <option value="games/twilight-princess.html">The Legend of Zelda: Twilight Princess</option>
+        <option value="games/link-to-the-past.html">The Legend of Zelda: A Link to the Past</option>
+        <option value="games/skyward-sword.html">The Legend of Zelda: Skyward Sword</option>
+        <option value="games/link-between-worlds.html">The Legend of Zelda: A Link Between Worlds</option>
+      </select>
+      <p style="font-size:0.8rem; color:var(--muted); margin-top:0.35rem;">Or browse the grid below &mdash; each card shows a summary, timeline placement, and key characters.</p>
+    </div>
+
+    <div class="grid" style="margin-top:1.5rem;">
+      <!-- Ocarina of Time -->
+      <a href="games/ocarina-of-time.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">Ocarina of Time</h3>
+          <span class="tag">N64 &bull; 3DS &bull; Switch 2 remake</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">A young Link draws the Master Sword and is sealed away for seven years, then returns as an adult to stop Ganondorf and save Hyrule.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Child Era / Adult Era split <span style="color:var(--ink-soft);">(Ocarina of Time)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Zelda, Ganondorf, Sheik, Navi</p>
+      </a>
+
+      <!-- Breath of the Wild -->
+      <a href="games/breath-of-the-wild.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">Breath of the Wild</h3>
+          <span class="tag">Wii U &bull; Switch</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">Link awakens after a 100-year slumber to reclaim his lost memories and defeat Calamity Ganon across a vast open Hyrule.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> At the end of the Zelda timeline (convergence point) <span style="color:var(--ink-soft);">(Breath of the Wild)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Zelda, Calamity Ganon, the Champions, Impa</p>
+      </a>
+
+      <!-- Tears of the Kingdom -->
+      <a href="games/tears-of-the-kingdom.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">Tears of the Kingdom</h3>
+          <span class="tag">Switch</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">Hyrule Castle rises into the sky; Link explores the Surface, the Sky, and the Depths to stop the Demon King Ganondorf.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Direct sequel to Breath of the Wild <span style="color:var(--ink-soft);">(Tears of the Kingdom)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Zelda, Ganondorf, Rauru, Sonia</p>
+      </a>
+
+      <!-- Majora's Mask -->
+      <a href="games/majoras-mask.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">Majora's Mask</h3>
+          <span class="tag">N64 &bull; 3DS</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">In Termina, Link relives the same three days to stop the possessed Skull Kid from pulling the moon down on the world.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Child Era, after Ocarina of Time <span style="color:var(--ink-soft);">(Majora's Mask)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Skull Kid, Majora, the Four Giants, Tatl</p>
+      </a>
+
+      <!-- The Wind Waker -->
+      <a href="games/wind-waker.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">The Wind Waker</h3>
+          <span class="tag">GameCube &bull; Wii U HD</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">On a vast ocean, Link sails between islands with the Wind Waker baton to rescue his sister from Ganondorf.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Adult Era, after Ocarina of Time <span style="color:var(--ink-soft);">(The Wind Waker)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Tetra/Zelda, Ganondorf, King of Red Lions, Medli</p>
+      </a>
+
+      <!-- Twilight Princess -->
+      <a href="games/twilight-princess.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">Twilight Princess</h3>
+          <span class="tag">GameCube &bull; Wii &bull; Wii U HD</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">Link, able to transform into a wolf, partners with Midna to banish the Twilight and defeat Zant and Ganondorf.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Child Era, after Ocarina of Time <span style="color:var(--ink-soft);">(Twilight Princess)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Midna, Zelda, Zant, Ganondorf</p>
+      </a>
+
+      <!-- A Link to the Past -->
+      <a href="games/link-to-the-past.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">A Link to the Past</h3>
+          <span class="tag">SNES</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">Link travels between Light and Dark Hyrule to rescue the maidens and defeat the sorcerer Agahnim and Ganon.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Pre-Ocarina era (Imprisoning War) <span style="color:var(--ink-soft);">(A Link to the Past)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Zelda, Agahnim, Ganon, Sahasrahla</p>
+      </a>
+
+      <!-- Skyward Sword -->
+      <a href="games/skyward-sword.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">Skyward Sword</h3>
+          <span class="tag">Wii &bull; Switch HD</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">The earliest-known tale: Link of Skyloft descends to the surface to rescue Zelda and faces the Demon King Demise.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Earliest in the timeline <span style="color:var(--ink-soft);">(Skyward Sword)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Zelda, Demise, Ghirahim, Fi</p>
+      </a>
+
+      <!-- A Link Between Worlds -->
+      <a href="games/link-between-worlds.html" class="card lore-card" style="text-decoration:none; color:inherit;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <h3 style="margin:0 0 0.4rem; font-size:1.2rem;">A Link Between Worlds</h3>
+          <span class="tag">3DS</span>
+        </div>
+        <p style="font-size:0.88rem; color:var(--ink-soft); margin:0 0 0.6rem;">Link merges into walls to travel between Hyrule and Lorule, confronting the sorcerer Yuga.</p>
+        <p style="margin:0;"><strong>Timeline:</strong> Same era as A Link to the Past <span style="color:var(--ink-soft);">(A Link Between Worlds)</span></p>
+        <p style="margin:0.35rem 0 0; font-size:0.88rem;"><strong>Key:</strong> Link, Zelda/Hilda, Yuga, Ravio, Seres</p>
+      </a>
+    </div>
+
+    <div class="lead-note" style="margin-top:2rem;">
+      Want the full story for a title? Click any card above, or use the sidebar &ldquo;Game Lore&rdquo; sub-menu to open that game&rsquo;s dedicated page with expanded lore, versions, and characters.
+    </div>
+  </div>
+</main>
+
+<div class="overlay" id="overlay"></div>
+<script src="js/main.js"></script>
+<script>
+document.getElementById('lore-picker').addEventListener('change', function () {
+  if (this.value) window.location.href = this.value;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini-Games Hub — The Legend of Zelda Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top-bar">
+  <button class="menu-toggle" aria-label="Open navigation">&#9776;</button>
+  <h1 class="site-title"><span class="gold">ZELDA</span> HUB</h1>
+</header>
+
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <div class="triforce-icon"></div>
+    <div class="brand-text">
+      <div class="brand-name">ZELDA HUB</div>
+      <div class="brand-tag">Hyrule Archive</div>
+    </div>
+  </div>
+
+  <ul class="nav-menu">
+    <li><a href="index.html" class="nav-link" data-section="home"><span class="icon">&#9733;</span>Home</a></li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown">
+        <summary class="nav-summary">Game Lore <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="lore.html" class="nav-link">All Titles</a></li>
+          <li><a href="games/ocarina-of-time.html" class="nav-link">Ocarina of Time</a></li>
+          <li><a href="games/breath-of-the-wild.html" class="nav-link">Breath of the Wild</a></li>
+          <li><a href="games/tears-of-the-kingdom.html" class="nav-link">Tears of the Kingdom</a></li>
+          <li><a href="games/majoras-mask.html" class="nav-link">Majora's Mask</a></li>
+          <li><a href="games/wind-waker.html" class="nav-link">The Wind Waker</a></li>
+          <li><a href="games/twilight-princess.html" class="nav-link">Twilight Princess</a></li>
+          <li><a href="games/link-to-the-past.html" class="nav-link">A Link to the Past</a></li>
+          <li><a href="games/skyward-sword.html" class="nav-link">Skyward Sword</a></li>
+          <li><a href="games/link-between-worlds.html" class="nav-link">A Link Between Worlds</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown" open>
+        <summary class="nav-summary">Mini-Games <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="wordle.html" class="nav-link">Zelda Wordle</a></li>
+          <li><a href="trivia.html" class="nav-link">Zelda Trivia Rush</a></li>
+          <li><a href="minigames.html" class="nav-link active">Mini-Games Hub</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li><a href="guides.html" class="nav-link"><span class="icon">&#10004;</span>100% Completion Guides</a></li>
+    <li><a href="videos.html" class="nav-link"><span class="icon">&#9755;</span>Video Tutorials</a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    The Legend of Zelda Hub<br>
+    <span style="font-size:0.6rem; opacity:0.8;">A fan-made Hyrule archive &mdash; not affiliated with Nintendo.</span>
+  </div>
+</nav>
+
+<main class="content">
+  <div class="section">
+    <header class="page-header">
+      <h1><span class="h1-icon">&#127925;</span>Mini-Games Hub</h1>
+      <p class="lead">Play two Zelda-themed mini-games &mdash; both linked directly from the &ldquo;Mini-Games&rdquo; sub-menu in the sidebar.</p>
+    </header>
+
+    <div class="mg-grid">
+      <a href="wordle.html" class="mg-card" style="text-decoration:none; color:inherit;">
+        <header>
+          <span class="tag">Word Game</span>
+          Zelda Wordle
+        </header>
+        <div class="mg-body">
+          <p style="font-size:0.95rem; color:var(--ink-soft); margin:0 0 1rem;">Guess the secret 5-letter Zelda word &mdash; characters, items, or locations from across the series. Uses your physical keyboard or the on-screen keyboard, with color-coded feedback (green = right spot, yellow = wrong spot, gray = not in word).</p>
+          <div style="margin-top:auto;">
+            <span class="btn" style="text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; color:var(--zelda-green-dark);">Play Zelda Wordle &#8594;</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="trivia.html" class="mg-card" style="text-decoration:none; color:inherit;">
+        <header>
+          <span class="tag">Quiz</span>
+          Zelda Trivia Rush
+        </header>
+        <div class="mg-body">
+          <p style="font-size:0.95rem; color:var(--ink-soft); margin:0 0 1rem;">A timed 60-second multiple-choice quiz covering lore, bosses, and Easter eggs across the featured games. Choose Kokiri, Hylian, or Master Mode difficulty, track your score, and chase the high score for each tier.</p>
+          <div style="margin-top:auto;">
+            <span class="btn" style="text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; color:var(--zelda-green-dark);">Play Trivia Rush &#8594;</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div class="lead-note" style="margin-top:2rem;">
+      Your Wordle win/loss streak and Trivia high scores are saved in your browser, so they persist between visits.
+    </div>
+  </div>
+</main>
+
+<div class="overlay" id="overlay"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
