@@ -416,31 +416,22 @@ li { margin-bottom: 0.35rem; }
 .guide-category li input { accent-color: var(--gold); transform: scale(1.15); }
 .guide-category li.done label { color: var(--muted); text-decoration: line-through; }
 
-/* Weapon & Shield stat category dropdowns (BotW, TP) */
+/* Weapon & Shield stat category dropdowns (BotW, TP) — match completion guides */
 .shrine-subcategory > summary {
+  background: var(--zelda-green-dark);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  letter-spacing: 1px;
+  list-style: none;
+  cursor: pointer;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
-  padding: 0.62rem 1rem;
-  color: var(--gold-soft);
-  font-weight: 800;
-  font-size: 0.92rem;
-  border-left: 3px solid transparent;
-  border-radius: 0 var(--radius) var(--radius) 0;
-  margin: 0 0.5rem 0.18rem 0;
-  cursor: pointer;
-  list-style: none;
-  transition: background 0.16s, color 0.16s, border-color 0.16s;
-}
-.shrine-subcategory > summary:hover,
-.shrine-subcategory[open] > summary {
-  color: #fff;
-  background: var(--gold-hover-bg);
-  border-left-color: var(--gold);
 }
 .shrine-subcategory > summary::-webkit-details-marker { display: none; }
-.shrine-subcategory summary .arrow { font-size: 0.75rem; transition: transform 0.2s; opacity: 0.7; }
+.shrine-subcategory summary .arrow { font-size: 0.75rem; transition: transform 0.2s; }
 .shrine-subcategory[open] summary .arrow { transform: rotate(90deg); }
 
 .shrine-list {
