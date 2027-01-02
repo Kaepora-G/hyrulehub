@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polls — Hyrule Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.poll-card {
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  background: #fffbf0;
+}
+.poll-card header {
+  background: var(--zelda-green-dark);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  letter-spacing: 1px;
+}
+.poll-card .poll-body {
+  padding: 1.25rem;
+}
+.poll-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-soft);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.poll-choice:last-child { border-bottom: none; }
+.poll-choice:hover { background: rgba(212, 175, 55, 0.1); }
+.poll-choice input { accent-color: var(--zelda-green-dark); transform: scale(1.15); }
+.poll-choice label { flex: 1; font-size: 1rem; cursor: pointer; }
+.poll-choice .vote-count { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
+.poll-results { margin-top: 1rem; padding: 1rem; background: rgba(212, 175, 55, 0.1); border-radius: var(--radius); }
+.poll-results h4 { margin: 0 0 0.5rem; font-family: var(--serif); color: var(--zelda-green-dark); }
+.result-bar { height: 24px; background: var(--border-soft); border-radius: 12px; overflow: hidden; margin-bottom: 0.5rem; position: relative; }
+.result-fill { height: 100%; background: var(--zelda-green-dark); transition: width 0.5s ease; }
+.result-label { position: absolute; left: 0.5rem; top: 50%; transform: translateY(-50%); color: #fff; font-size: 0.85rem; font-weight: 700; text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+</style>
+</head>
+<body>
+
+<header class="top-bar">
+  <button class="menu-toggle" aria-label="Open navigation">&#9776;</button>
+  <h1 class="site-title"><span class="gold">Hyrule</span> Hub</h1>
+</header>
+
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <div class="triforce-icon"></div>
+    <div class="brand-text">
+      <div class="brand-name">Hyrule Hub</div>
+      <div class="brand-tag">Hyrule Archive</div>
+    </div>
+  </div>
+
+  <ul class="nav-menu">
+    <li><a href="index.html" class="nav-link" data-section="home"><span class="icon">&#9733;</span>Home</a></li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown">
+        <summary class="nav-summary">Game Lore <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="lore.html" class="nav-link">All Titles</a></li>
+          <li><a href="games/ocarina-of-time.html" class="nav-link">Ocarina of Time</a></li>
+          <li><a href="games/breath-of-the-wild.html" class="nav-link">Breath of the Wild</a></li>
+          <li><a href="games/tears-of-the-kingdom.html" class="nav-link">Tears of the Kingdom</a></li>
+          <li><a href="games/majoras-mask.html" class="nav-link">Majora's Mask</a></li>
+          <li><a href="games/wind-waker.html" class="nav-link">The Wind Waker</a></li>
+          <li><a href="games/twilight-princess.html" class="nav-link">Twilight Princess</a></li>
+          <li><a href="games/link-to-the-past.html" class="nav-link">A Link to the Past</a></li>
+          <li><a href="games/skyward-sword.html" class="nav-link">Skyward Sword</a></li>
+          <li><a href="games/link-between-worlds.html" class="nav-link">A Link Between Worlds</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li class="nav-group">
+      <details class="nav-dropdown">
+        <summary class="nav-summary">Mini-Games <span class="chevron">&#9660;</span></summary>
+        <ul class="sub-menu">
+          <li><a href="wordle.html" class="nav-link">Zelda Wordle</a></li>
+          <li><a href="trivia.html" class="nav-link">Zelda Trivia Rush</a></li>
+          <li><a href="minigames.html" class="nav-link">Mini-Games Hub</a></li>
+        </ul>
+      </details>
+    </li>
+
+    <li><a href="guides.html" class="nav-link"><span class="icon">&#10004;</span>100% Completion Guides</a></li>
+    <li><a href="videos.html" class="nav-link"><span class="icon">&#9755;</span>Video Tutorials</a></li>
+    <li><a href="weapon-stats.html" class="nav-link"><span class="icon">⚔️</span>Weapon, Shield & Bow</a></li>
+    <li><a href="polls.html" class="nav-link active"><span class="icon">🗳️</span>Polls</a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    The Legend of Zelda Hub<br>
+    <span style="font-size:0.6rem; opacity:0.8;">A fan-made Hyrule archive &mdash; not affiliated with Nintendo.</span>
+  </div>
+</nav>
+
+<main class="content">
+  <div class="section">
+    <header class="page-header">
+      <h1><span class="h1-icon">🗳️</span>Polls</h1>
+      <p class="lead">Cast your vote on the great debates of Hyrule.</p>
+    </header>
+
+    <div class="poll-card">
+      <header>Breath of the Wild or Tears of the Kingdom: Which is better?</header>
+      <div class="poll-body">
+        <form id="botw-totk-poll">
+          <div class="poll-choice">
+            <input type="radio" name="botw-totk" value="botw" id="choice-botw">
+            <label for="choice-botw">Breath of the Wild</label>
+            <span class="vote-count" id="vote-botw">0 votes</span>
+          </div>
+          <div class="poll-choice">
+            <input type="radio" name="botw-totk" value="totk" id="choice-totk">
+            <label for="choice-totk">Tears of the Kingdom</label>
+            <span class="vote-count" id="vote-totk">0 votes</span>
+          </div>
+        </form>
+
+        <div class="poll-results" id="botw-totk-results" style="display:none;">
+          <h4>Results</h4>
+          <div class="result-bar">
+            <div class="result-fill" id="fill-botw" style="width:0%;"></div>
+            <span class="result-label" id="label-botw">Breath of the Wild</span>
+          </div>
+          <div class="result-bar">
+            <div class="result-fill" id="fill-totk" style="width:0%;"></div>
+            <span class="result-label" id="label-totk">Tears of the Kingdom</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="overlay" id="overlay"></div>
+<script src="js/main.js"></script>
+<script>
+(function() {
+  const form = document.getElementById('botw-totk-poll');
+  const results = document.getElementById('botw-totk-results');
+  const voteBotw = document.getElementById('vote-botw');
+  const voteTotk = document.getElementById('vote-totk');
+  const fillBotw = document.getElementById('fill-botw');
+  const fillTotk = document.getElementById('fill-totk');
+  const labelBotw = document.getElementById('label-botw');
+  const labelTotk = document.getElementById('label-totk');
+
+  let votes = { botw: 0, totk: 0 };
+
+  function updateDisplay() {
+    const total = votes.botw + votes.totk;
+    voteBotw.textContent = votes.botw + ' vote' + (votes.botw !== 1 ? 's' : '');
+    voteTotk.textContent = votes.totk + ' vote' + (votes.totk !== 1 ? 's' : '');
+
+    if (total > 0) {
+      const pctBotw = Math.round((votes.botw / total) * 100);
+      const pctTotk = Math.round((votes.totk / total) * 100);
+      fillBotw.style.width = pctBotw + '%';
+      fillTotk.style.width = pctTotk + '%';
+      labelBotw.textContent = 'Breath of the Wild — ' + pctBotw + '%';
+      labelTotk.textContent = 'Tears of the Kingdom — ' + pctTotk + '%';
+    }
+  }
+
+  form.addEventListener('change', function(e) {
+    if (e.target.name === 'botw-totk') {
+      votes[e.target.value]++;
+      updateDisplay();
+      results.style.display = 'block';
+      e.target.disabled = true;
+    }
+  });
+
+  updateDisplay();
+})();
+</script>
+</body>
+</html>
