@@ -417,6 +417,9 @@ li { margin-bottom: 0.35rem; }
 .guide-category li.done label { color: var(--muted); text-decoration: line-through; }
 
 /* Weapon & Shield stat category dropdowns (BotW, TP) — match completion guides */
+.shrine-subcategory {
+  margin-bottom: 1rem;
+}
 .shrine-subcategory > summary {
   background: var(--zelda-green-dark);
   color: #fff;
